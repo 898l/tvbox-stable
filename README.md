@@ -4,11 +4,11 @@
 
 支持四种部署方式：**Cloudflare Worker**（免费）、**Vercel**（免费）、**Docker**（一行命令）、**本地运行**（一键脚本）。
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/898l/tvbox)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/898l/tvbox-stable)
 
 点上面按钮即可跳转 Cloudflare 网页部署（需先登录 CF，按提示授权 GitHub、创建 KV 绑定即可，不用装 Node.js、不用敲命令）。
 
-也可以部署到 Vercel：[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/898l/tvbox&env=ADMIN_TOKEN)
+也可以部署到 Vercel：[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/898l/tvbox-stable&env=ADMIN_TOKEN)
 
 ## 功能
 
@@ -35,8 +35,8 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/898l/tvbox.git
-cd tvbox
+git clone https://github.com/898l/tvbox-stable.git
+cd tvbox-stable
 ```
 
 ### 2. 配置环境变量
@@ -78,8 +78,8 @@ docker compose up -d --build  # 重新构建并启动
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/898l/tvbox.git
-cd tvbox
+git clone https://github.com/898l/tvbox-stable.git
+cd tvbox-stable
 ```
 
 ### 2. 一键启动
@@ -120,7 +120,7 @@ nohup node scripts/start.js > tvbox.log 2>&1 &
 
 ### 方式 A：网页部署（不用装 Node.js）
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/898l/tvbox)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/898l/tvbox-stable)
 
 1. 点按钮，登录 Cloudflare，按提示授权 GitHub（会自动 fork 本仓库到你的账号）
 2. 确认项目名后点部署，KV 存储会自动创建并绑定
@@ -136,8 +136,8 @@ nohup node scripts/start.js > tvbox.log 2>&1 &
 适合想用 wrangler 管理的用户，需要本地装 Node.js 18+：
 
 ```bash
-git clone https://github.com/898l/tvbox.git
-cd tvbox
+git clone https://github.com/898l/tvbox-stable.git
+cd tvbox-stable
 npm install
 npx wrangler login
 echo "your-admin-password" | npx wrangler secret put ADMIN_TOKEN
@@ -150,7 +150,7 @@ KV 不用手动创建，`wrangler.toml` 里只声明了绑定，部署时自动�
 
 免费，不用自己的服务器，全程网页操作，不用装 Node.js、不用敲命令。
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/898l/tvbox&env=ADMIN_TOKEN)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/898l/tvbox-stable&env=ADMIN_TOKEN)
 
 ### 第 1 步：导入仓库
 
